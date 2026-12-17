@@ -1,5 +1,6 @@
+
 streamlit
-tensorflow
-mediapipe
-opencv-python-headless
-numpy
+tensorflow==2.22.0
+mediapipe==1.4.0
+opencv-python-headless==5.1.0.95
+numpy==2.5.5
